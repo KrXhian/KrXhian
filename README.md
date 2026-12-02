@@ -5,7 +5,7 @@
 - Python
 - C++
 - Rust
-- 
+
 **Databases**
 - PostgreSQL
 - MySQL
